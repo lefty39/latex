@@ -88,11 +88,35 @@ For vector spaces $V$ and $W$ over field $F$, a map $f:V\to W$ such that $\foral
     \item[matrix multiplication] if $A$ is an $m\times p$ matrix and $B$ is an $p\times n$ matrix, then the product $AB$ is an $m\times n$ matrix defined by $[AB]_{ij} = \sum_{k=1}^p a_{ik}b_{kj}$. In other words, $[AB]_{ij}$ is the dot product of the $i$th row of $A$ and the $j$th column of $B$.
     \item[inverse] for square matrix $A$, the square matrix $A^{-1}$ such that $AA^{-1} = A^{-1}A=I$.
     \item[transpose] $[A^\intercal]_{ij} := [A]_{ji}$ 
+    \item[trace] $\operatorname{tr}(A)=\sum_{i=1}^{n} A_{ii}$
 \end{description}
 \subsection{Theorems}
 \begin{itemize}
     \item A matrix is invertible iff the only solution to $Av = 0$ is $v=0$ iff the determinant is nonzero.
     \item $Ax = b$ has a solution (is consistent) iff $\operatorname{rank}(A)=\operatorname{rank}(A|b)$
     %\item if $Ax = b$ is consistent with $\operatorname{rank}(A)=r$ and $\operatorname{nullity}(f) = n - r$, every solution is of the form $s = s_0 + \sum_{i=1}^{n-r} a_i u_i$, where $s_0$ is a particular solution to $Ax=b$ 
+    \item The transpose has the following properties: \begin{itemize}
+        \item $(AB)^\intercal = B^\intercal A^\intercal$
+        \item $(A+B)^\intercal = A^\intercal + B^\intercal$
+        \item $(cA)^\intercal = c(A^\intercal)$
+    \end{itemize}
+    \item The determinant has the following properties: \begin{itemize}
+        \item $\det(A)=\det(A^\intercal)$
+        \item $\det(D)=\prod_{i=1}^{n}D_{ii}$, where $D$ is either a diagonal or triangular $n\times n$ matrix.
+        \item $\det(AB) = \det(A)\det(B)$
+        \item $A$ and $B$ are similar $\implies \det(A) = \det(B)$
+    \end{itemize}
 \end{itemize}
+
+\section{Inner products}
+\begin{description}
+    \item[inner product] the map $\langle \cdot, \cdot \rangle : V\times V \to F$ such that $\forall u,v,w \in V, \forall c \in F$ \begin{itemize}
+        \item $\langle u + v, w \rangle = \langle u,w \rangle + \langle v,w\rangle$
+        \item $\langle cv, w \rangle = c\langle v,w\rangle$
+        \item $\overline{\langle v,w\rangle} = \langle w,v \rangle$
+        \item $x \neq 0 \implies \langle x,x \rangle > 0$
+    \end{itemize}
+    \item[projection] $\operatorname{proj}_u v = \frac{\langle v,u\rangle}{\langle u,u \rangle}u$
+    \item[orthogonal] Two vectors $v$ and $w$ iff $\langle v,w \rangle = 0$
+\end{description}
 \end{document}
