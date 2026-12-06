@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1796453266.20988 "/home/vexic/Documents/vscode/gitlatex/latex/cheatsheets/linear algebra/main.tex" "main.pdf" "main" 1796453266.80288 0
-  "/home/vexic/Documents/vscode/gitlatex/latex/cheatsheets/linear algebra/main.tex" 1796453265.9507 9301 7010789bc5bd34cdc7cd03e05c6edeb0 ""
+["pdflatex"] 1796456525.41883 "/home/vexic/Documents/vscode/gitlatex/latex/cheatsheets/linear algebra/main.tex" "main.pdf" "main" 1796456526.03431 0
+  "/home/vexic/Documents/vscode/gitlatex/latex/cheatsheets/linear algebra/main.tex" 1796456525.15308 10088 c5817aaba3a3b282ac21b1ff8d7591f6 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertine/lbtn_25tcsq.enc" 1490131464 2921 8ca0eb0831f9bc5da080d3697cfe67bf ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertine/lbtn_76gpa5.enc" 1490131464 2933 9ad527ce78d7c5fa0a642dead095f172 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/libertine/lbtn_7grukw.enc" 1490131464 2934 a4a9158faed2e9e89c771b4e3b7fc12f ""
@@ -137,9 +137,9 @@
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1795478400 43785 66587115382950aca692b5f6e3c2fb74 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1796447646 4755195 3c5faef81edf49ccae7e9a68cad95466 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1796447345 3520501 51d49b370479aa916d4571742fd17d38 ""
-  "main.aux" 1796453266.7227 957 1d264c6171b1925f2fa49787f5af54be "pdflatex"
-  "main.out" 1796453266.7227 824 0f001c6cc6c329eee6e9318f01eed73e "pdflatex"
-  "main.tex" 1796453265.9507 9301 7010789bc5bd34cdc7cd03e05c6edeb0 ""
+  "main.aux" 1796456525.95033 1245 58ecc1d7f1691d70f44e2588918cc092 "pdflatex"
+  "main.out" 1796456525.95033 1136 e8fd7f18dc80aaaede107aa7614370e9 "pdflatex"
+  "main.tex" 1796456525.15308 10088 c5817aaba3a3b282ac21b1ff8d7591f6 ""
   (generated)
   "main.aux"
   "main.fls"

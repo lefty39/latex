@@ -118,15 +118,31 @@ For vector spaces $V$ and $W$ over field $F$, a map $f:V\to W$ such that $\foral
             \end{itemize}
 \end{itemize}
 
-\section{Inner products}
+\section{Diagonalization}
 \begin{description}
-    \item[inner product] a map $\langle \cdot, \cdot \rangle : V\times V \to F$ such that $\forall u,v,w \in V, \forall c \in F$ \begin{itemize}
+    \item[diagonalizable] A linear operator $f:V\to V$ iff there is an ordered basis $B$ such that $[f]_B$ is diagonal.
+    \item[eigenvector] A nonzero vector $v$ iff $\exists\lambda\in F : f(v) = \lambda v$.
+    \item[eigenvalue] The scalar $\lambda$ for which $f(v) = \lambda v$.
+    \item[characteristic polynomial] $\det\left( A - \lambda I \right)$
+\end{description}
+\subsection{Theorems}
+\begin{itemize}
+    \item $f$ is diagonalizable iff there exists an ordered basis $B$ of eigenvectors of $f$.
+    \item The roots of the characteristic polynomial for $[f]$ are eigenvalues of $f$, regardless of basis.
+    \item nonzero $v$ is an eigenvector of $A$ iff $\det(A-\lambda I)v = 0$ and $\lambda$ is an eigenvalue of $A$.
+\end{itemize}
+
+\section{Inner products}
+a map $\langle \cdot, \cdot \rangle : V\times V \to F$ such that $\forall u,v,w \in V, \forall c \in F$ \begin{itemize}
         \item $\langle u + v, w \rangle = \langle u,w \rangle + \langle v,w\rangle$
         \item $\langle cv, w \rangle = c\langle v,w\rangle$
         \item $\overline{\langle v,w\rangle} = \langle w,v \rangle$
         \item $x \neq 0 \implies \langle x,x \rangle > 0$
     \end{itemize}
+\begin{description}
     \item[projection] $\operatorname{proj}_u v = \frac{\langle v,u\rangle}{\langle u,u \rangle}u$
     \item[orthogonal] Two vectors $v$ and $w$ iff $\langle v,w \rangle = 0$
 \end{description}
+\subsection{Theorems}
+
 \end{document}
