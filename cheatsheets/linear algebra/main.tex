@@ -120,13 +120,22 @@ For vector spaces $V$ and $W$ over field $F$, a map $f:V\to W$ such that $\foral
     \item[diagonalizable] A linear operator $f:V\to V$ iff there is an ordered basis $B$ such that $[f]_B$ is diagonal.
     \item[eigenvector] A nonzero vector $v$ iff $\exists\lambda\in F : f(v) = \lambda v$.
     \item[eigenvalue] The scalar $\lambda$ for which $f(v) = \lambda v$.
+    \item[eigenspace] $\operatorname{Ker}(A - \lambda I)$
     \item[characteristic polynomial] $\det\left( A - \lambda I \right)$
+    \item[algebraic multiplicity] multiplicity of an eigenvalue as a root
+    \item[geometric multiplicity] $\operatorname{Null}(A - \lambda I) = \dim(\text{eigenspace})$
 \end{description}
 \subsection{Theorems}
 \begin{itemize}
-    \item $f$ is diagonalizable iff there exists an ordered basis $B$ of eigenvectors of $f$.
+    \item $f:V\to V$ is diagonalizable \begin{itemize}
+        \item[$\Leftrightarrow$] there exists an ordered basis $B$ of eigenvectors of $f$.
+        \item[$\Leftrightarrow$] the multiplicites are equal for all eigenvalues.
+        \item[$\Leftarrow$] there are $\dim(V)$ distinct eigenvalues
+    \end{itemize}
     \item The roots of the characteristic polynomial for $[f]$ are eigenvalues of $f$, regardless of basis.
     \item nonzero $v$ is an eigenvector of $A$ iff $(A-\lambda I)v = 0$ and $\lambda$ is an eigenvalue of $A$.
+    \item if $G$ is the geom. mult. and $A$ the alg. mult. of an eigenvalue, then $1 \leq G \leq A$.
+    \item if $A$ is triangular, the diagonal entries are the eigenvalues.
 \end{itemize}
 
 \section{Inner products}
@@ -141,5 +150,8 @@ a map $\langle \cdot, \cdot \rangle : V\times V \to F$ such that $\forall u,v,w 
     \item[orthogonal] Two vectors $v$ and $w$ iff $\langle v,w \rangle = 0$
 \end{description}
 \subsection{Theorems}
+\begin{itemize}
+    \item 
+\end{itemize}
 
 \end{document}
