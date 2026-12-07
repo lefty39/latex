@@ -89,6 +89,7 @@ For vector spaces $V$ and $W$ over field $F$, a map $f:V\to W$ such that $\foral
     \item[inverse] for square matrix $A$, the square matrix $A^{-1}$ such that $AA^{-1} = A^{-1}A=I$.
     \item[transpose] $[A^\intercal]_{ij} := [A]_{ji}$ 
     \item[trace] $\operatorname{tr}(A)=\sum_{i=1}^{n} A_{ii}$
+    \item[orthogonal] iff $A^\intercal = A^{-1}$
 \end{description}
 \subsection{Theorems}
 \begin{itemize}
@@ -104,6 +105,7 @@ For vector spaces $V$ and $W$ over field $F$, a map $f:V\to W$ such that $\foral
         \item $\det(A)=\det(A^\intercal)$
         \item $\det(D)=\prod_{i=1}^{n}D_{ii}$, where $D$ is either a diagonal or triangular $n\times n$ matrix.
         \item $\det(AB) = \det(A)\det(B)$
+        \item $\det(A^n) = \det(A)^n$
         \item $A$ and $B$ are similar $\implies \det(A) = \det(B)$
         \item $\det(A^{-1})=1/\det(A)$
     \end{itemize}
@@ -113,6 +115,12 @@ For vector spaces $V$ and $W$ over field $F$, a map $f:V\to W$ such that $\foral
         \item multiplying each entry of a row/column of $A$ by a scalar $k$, then $\det(B) = k\det(A)$.
         \item adding a multiple of row/column $i$ to row/column $j$ for $i\neq j$, then $\det(A)=\det(B)$
             \end{itemize}
+    \item $D^n$ is just the powers of the diagonal entries.
+    \item Orthogonal matrices $Q$ and $P$ have the following properties: \begin{itemize}
+        \item $\det(Q) = \pm1$.
+        \item $Q^\intercal$ and $Q^{-1}$ are orthogonal.
+        \item $QP$ is orthogonal.
+    \end{itemize}
 \end{itemize}
 
 \section{Diagonalization}
@@ -137,6 +145,10 @@ For vector spaces $V$ and $W$ over field $F$, a map $f:V\to W$ such that $\foral
     \item if $G$ is the geom. mult. and $A$ the alg. mult. of an eigenvalue, then $1 \leq G \leq A$.
     \item if $A$ is triangular, the diagonal entries are the eigenvalues.
 \end{itemize}
+\subsection{Methods}
+\begin{itemize}
+    \item Eigenvalues
+\end{itemize}
 
 \section{Inner products}
 a map $\langle \cdot, \cdot \rangle : V\times V \to F$ such that $\forall u,v,w \in V, \forall c \in F$ \begin{itemize}
@@ -146,7 +158,8 @@ a map $\langle \cdot, \cdot \rangle : V\times V \to F$ such that $\forall u,v,w 
         \item $x \neq 0 \implies \langle x,x \rangle > 0$
     \end{itemize}
 \begin{description}
-    \item[projection] $\operatorname{proj}_u v = \frac{\langle v,u\rangle}{\langle u,u \rangle}u$
+    \item[projection] $\operatorname{proj}_u(v) = \frac{\langle v,u\rangle}{\langle u,u \rangle}u$
+    \item[orthogonal projection] $\operatorname{oproj}_u(v) = v - \operatorname{proj}_u(v)$ 
     \item[orthogonal] Two vectors $v$ and $w$ iff $\langle v,w \rangle = 0$
 \end{description}
 \subsection{Theorems}
